@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pem
+*.key
+kubeconfig
+kubeconfig.*
+credentials
+credentials.*
+k8s_manifests/mongo/secrets.yaml
